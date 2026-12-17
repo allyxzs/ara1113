@@ -1,0 +1,9 @@
+{
+  "sittingMinutes": 420,
+  "minutesSinceLastBreak": 95,
+  "breaksTaken": 3,
+  "steps": 2600,
+  "energy": 3,
+  "stiffness": 4,
+  "availableMinutes": 5
+}
